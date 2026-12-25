@@ -1,0 +1,13 @@
+{
+  "name": "orders",
+  "version": "1.0.0",
+  "description": "REST API заказов на Fastify + MongoDB (mongoose)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "fastify": "^4.29.1",
+    "mongoose": "^8.20.1"
+  }
+}
